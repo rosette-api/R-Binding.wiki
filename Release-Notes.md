@@ -1,5 +1,5 @@
 ## Critical Changes ##
-These are modifications since the previous release that require changes in your calls to the binding.
+These are modifications since the previous release that may require changes in your calls to the binding.
 ### 1.4.2 (Develop) ###
 ### 1.4.1 ###
 * order of Api arguments changed, custom-header moved after url
